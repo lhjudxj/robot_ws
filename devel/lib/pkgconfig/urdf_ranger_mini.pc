@@ -1,0 +1,8 @@
+prefix=/home/hnu/robot_ws/devel
+
+Name: urdf_ranger_mini
+Description: Description of urdf_ranger_mini
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

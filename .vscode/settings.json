@@ -1,0 +1,13 @@
+{
+    "cmake.sourceDirectory": "/home/hnu/robot_ws/src/rplidar_ros",
+    "python.autoComplete.extraPaths": [
+        "/home/hnu/robot_ws/devel/lib/python3/dist-packages",
+        "/home/hnu/gz_robot/devel/lib/python3/dist-packages",
+        "/opt/ros/noetic/lib/python3/dist-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/hnu/robot_ws/devel/lib/python3/dist-packages",
+        "/home/hnu/gz_robot/devel/lib/python3/dist-packages",
+        "/opt/ros/noetic/lib/python3/dist-packages"
+    ]
+}

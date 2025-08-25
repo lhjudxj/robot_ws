@@ -1,0 +1,5 @@
+<launch>
+    <node pkg="path_rviz" type="path_node" name="path_node">
+        <param name="output_path" value="$(find path_rviz)/path_data/"/>
+    </node>
+</launch>

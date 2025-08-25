@@ -1,0 +1,1 @@
+src/sherpa_onnx_ros/models/vits-icefall-zh-aishell3/rule.far filter=lfs diff=lfs merge=lfs -text

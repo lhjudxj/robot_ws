@@ -1,0 +1,12 @@
+<launch>
+   <!-- <arg name="map" default="test_804.yaml" /> -->
+    <!-- 运行地图服务器，并且加载设置的地图-->
+    <!-- <node name="map_server" pkg="map_server" type="map_server" args="$(find start)/map/$(arg map)"/> -->
+
+    <arg name="map" default="803.yaml" />
+    <!-- 运行地图服务器，并且加载设置的地图-->
+    <!-- 狭长走廊测试 -->
+    <!-- <node name="map_server" pkg="map_server" type="map_server" args="/home/hnu/桌面/$(arg map)"/> -->
+    <node name="map_server" pkg="map_server" type="map_server" args="$(find start)/map/$(arg map)"/>
+
+</launch>

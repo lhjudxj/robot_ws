@@ -1,0 +1,24 @@
+<launch>
+
+<node pkg="robot_pose_ekf" type="robot_pose_ekf" name="robot_pose_ekf">
+  <!-- <param name="output_frame" value="fusion_odom"/> -->
+  <param name="output_frame" value="odom"/>
+  <param name="base_footprint_frame" value="base_link"/>
+  <param name="freq" value="50.0"/>
+  <param name="sensor_timeout" value="1.0"/>  
+  <param name="odom_used" value="true"/>
+  <param name="odom_data" value="/ranger_base_node/odom"/>
+  <!-- <param name="odom_data" value="/odom"/> -->
+  <param name="imu_used" value="true"/>
+  <param name="imu_data" value="/imu/data"/>
+  
+  <param name="vo_used" value="false"/>
+
+  <!-- <param name="pose_pub" value="/odom"/> -->
+  <!-- <remap from="odom_combined" to="/fusion_odom" /> -->
+
+  <!-- <remap from="odom" to="/odom" /> -->
+</node>
+
+</launch>
+

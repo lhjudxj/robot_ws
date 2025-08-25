@@ -1,0 +1,14 @@
+<launch>
+  <node pkg="pointcloud_to_laserscan" 
+        type="laserscan_to_pointcloud_node" 
+        name="laserscan_to_pointcloud" 
+        output="screen">
+    <!-- 重映射话题 -->
+    <remap from="scan_in" to="scan" />
+    <remap from="cloud" to="cloud" />
+    
+    <!-- 参数设置 -->
+    <param name="target_frame" type="string" value="laser" />
+    <param name="transform_tolerance" type="double" value="0.01" />
+  </node>
+</launch>

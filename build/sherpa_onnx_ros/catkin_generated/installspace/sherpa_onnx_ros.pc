@@ -1,0 +1,8 @@
+prefix=/home/hnu/robot_ws/install
+
+Name: sherpa_onnx_ros
+Description: Description of sherpa_onnx_ros
+Version: 1.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

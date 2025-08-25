@@ -1,0 +1,19 @@
+<launch>
+
+    <node pkg="move_base" type="move_base" respawn="false" name="move_base" output="screen" clear_params="true">
+        <rosparam file="$(find start)/param/costmap_common_params.yaml" command="load" ns="global_costmap" />
+        <rosparam file="$(find start)/param/costmap_common_params.yaml" command="load" ns="local_costmap" />
+        <rosparam file="$(find start)/param/local_costmap_params.yaml" command="load" />
+        <rosparam file="$(find start)/param/global_costmap_params.yaml" command="load" />
+
+        <!-- <rosparam file="$(find start)/param/base_local_planner_params.yaml" command="load" /> -->
+        <!-- <param name="base_local_planner" value="dwa_local_planner/DWAPlannerROS" />
+        <rosparam file="$(find start)/param/dwa_local_planner_params.yaml"/> -->
+        <param name="base_local_planner" value="teb_local_planner/TebLocalPlannerROS" />
+        <rosparam file="$(find start)/param/teb_local_planner_params.yaml"/>
+        
+        
+        <param name="controller_frequency" value="10.0"/> 
+    </node>
+
+</launch>

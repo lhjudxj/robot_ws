@@ -1,0 +1,21 @@
+global_costmap:
+  global_frame: map
+  robot_base_frame: base_link
+  update_frequency: 1.0
+  transform_tolerance: 0.5
+  inflation_radius: 0.1 #最小值为0.446
+  static_map: true
+  # plugins:
+  #   - {name: static_layer, type: "costmap_2d::StaticLayer"}  # 静态地图层
+  #   - {name: obstacle_layer, type: "costmap_2d::ObstacleLayer"}  # 障碍物层
+  #   - {name: inflation_layer, type: "costmap_2d::InflationLayer"}  # 
+  # obstacle_layer:
+  #   observation_sources: laser_scan
+  #   laser_scan:
+  #     sensor_frame: laser
+  #     data_type: LaserScan
+  #     topic: scan
+  #     marking: true
+  #     clearing: true
+  # inflation_layer:
+  #   cost_scaling_factor: 5.0  # 默认值为10，降低可使路径更保守

@@ -1,0 +1,8 @@
+prefix=/home/hnu/robot_ws/devel
+
+Name: pcl_and_laserscan
+Description: Description of pcl_and_laserscan
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 
